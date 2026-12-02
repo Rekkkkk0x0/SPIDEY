@@ -1,11 +1,7 @@
-# Pocket cloud interface channel
+# oxo cloud update channel
 
-Only static UI bundles are hosted here. Users import one small cloud script JSON.
+The live index and versioned UI assets are published on the oxo-cloud-assets branch. The copy of releases.json on main is for previously distributed launchers.
 
-The script checks releases.json on its first explicit open after reloading Tavern. A compatible newer version is offered with Update / Use current version; it is never installed without the user's choice. Cached versions work if the channel is offline. New UI changes must be built and published, not just edited in an unrelated source file.
+Publish validated UI and feature assets to the dedicated branch first. Pin each edition to the immutable asset commit, then update the live manifest and the mirror on main. Purge both mutable CDN manifest URLs after publishing. Keep this branch limited to active phone releases to stay below the CDN package size limit.
 
-For each release: build all editions, gzip their standalone index.html files, base64-encode the gzip bytes into a versioned .txt path, and publish these immutable files first. Then update releases.json with a higher semantic version, bridge=1, exact compressedBytes and SHA-256 of the GZIP BYTES (not the base64 string), and immutable full-commit URLs on fastly/gcore/testingcf.jsdelivr.net. Keep all old assets; older scripts and users choosing their current version need them. Purge the three @main/phone-ui/releases.json CDN paths after publishing so their mutable channel caches refresh.
-
-Never put API keys, chats or user saves in this repository. Static resource caching is browser-local and separate from account-scoped phone saves. Changing the host bridge protocol requires a new small script; UI-only changes use this channel. Unsupported bridge versions are ignored by older scripts.
-
-Current payloads were built from the locally validated Pocket 1.9.3 UI. See the distributed REVIEW_1.9.4.md for tests and limitations.
+Current release: 0.9.6. The obsolete 1.x development release series is retired. Do not publish private data or credentials here.
