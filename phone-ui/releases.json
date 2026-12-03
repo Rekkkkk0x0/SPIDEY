@@ -3,38 +3,38 @@
   "editions": {
     "default": {
       "edition": "default",
-      "version": "0.9.6",
+      "version": "0.9.7",
       "bridge": 1,
-      "sha256": "aa976259b9bfe98c9cabe60302e95586813c82ebb942b6f98db4b2fadbf20221",
-      "compressedBytes": 3731614,
+      "sha256": "becb9ee266ced00250b19e8d6da41b4a399ef7176ac6f1175a98d7d8a3534990",
+      "compressedBytes": 3740419,
       "urls": [
-        "https://fastly.jsdelivr.net/gh/Rekkkkk0x0/SPIDEY@6758757a616770bf9ce3f2a3f5ea5bf0f23c6531/phone-ui/v0.9.6/default.aa976259b9bfe98c.txt",
-        "https://gcore.jsdelivr.net/gh/Rekkkkk0x0/SPIDEY@6758757a616770bf9ce3f2a3f5ea5bf0f23c6531/phone-ui/v0.9.6/default.aa976259b9bfe98c.txt",
-        "https://testingcf.jsdelivr.net/gh/Rekkkkk0x0/SPIDEY@6758757a616770bf9ce3f2a3f5ea5bf0f23c6531/phone-ui/v0.9.6/default.aa976259b9bfe98c.txt"
+        "https://fastly.jsdelivr.net/gh/Rekkkkk0x0/SPIDEY@3c6f9ac3db72364c58de6d0229e3b1fd3a9fbbce/phone-ui/v0.9.7/default.becb9ee266ced002.txt",
+        "https://gcore.jsdelivr.net/gh/Rekkkkk0x0/SPIDEY@3c6f9ac3db72364c58de6d0229e3b1fd3a9fbbce/phone-ui/v0.9.7/default.becb9ee266ced002.txt",
+        "https://testingcf.jsdelivr.net/gh/Rekkkkk0x0/SPIDEY@3c6f9ac3db72364c58de6d0229e3b1fd3a9fbbce/phone-ui/v0.9.7/default.becb9ee266ced002.txt"
       ]
     },
     "peter-social": {
       "edition": "peter-social",
-      "version": "0.9.6",
+      "version": "0.9.7",
       "bridge": 1,
-      "sha256": "47d94395f8d51216221efa220ee3b744da17e48a7efca81878d9b940ea823921",
-      "compressedBytes": 3735591,
+      "sha256": "2241c840643b1561760af2b0ea25a9af9023e44b62a1cd89d52a5ae66b0b71a7",
+      "compressedBytes": 3744722,
       "urls": [
-        "https://fastly.jsdelivr.net/gh/Rekkkkk0x0/SPIDEY@6758757a616770bf9ce3f2a3f5ea5bf0f23c6531/phone-ui/v0.9.6/peter-social.47d94395f8d51216.txt",
-        "https://gcore.jsdelivr.net/gh/Rekkkkk0x0/SPIDEY@6758757a616770bf9ce3f2a3f5ea5bf0f23c6531/phone-ui/v0.9.6/peter-social.47d94395f8d51216.txt",
-        "https://testingcf.jsdelivr.net/gh/Rekkkkk0x0/SPIDEY@6758757a616770bf9ce3f2a3f5ea5bf0f23c6531/phone-ui/v0.9.6/peter-social.47d94395f8d51216.txt"
+        "https://fastly.jsdelivr.net/gh/Rekkkkk0x0/SPIDEY@3c6f9ac3db72364c58de6d0229e3b1fd3a9fbbce/phone-ui/v0.9.7/peter-social.2241c840643b1561.txt",
+        "https://gcore.jsdelivr.net/gh/Rekkkkk0x0/SPIDEY@3c6f9ac3db72364c58de6d0229e3b1fd3a9fbbce/phone-ui/v0.9.7/peter-social.2241c840643b1561.txt",
+        "https://testingcf.jsdelivr.net/gh/Rekkkkk0x0/SPIDEY@3c6f9ac3db72364c58de6d0229e3b1fd3a9fbbce/phone-ui/v0.9.7/peter-social.2241c840643b1561.txt"
       ]
     },
     "reunion": {
       "edition": "reunion",
-      "version": "0.9.6",
+      "version": "0.9.7",
       "bridge": 1,
-      "sha256": "3381c8a2a9f506a5dd3f84f667d360eb5d352c57a935b4e8562e0319a305b86e",
-      "compressedBytes": 3740139,
+      "sha256": "f6e0710cf2f2b4c7883a7e5769318ddf98550cc923405b04dfad0846d2832dd0",
+      "compressedBytes": 3750562,
       "urls": [
-        "https://fastly.jsdelivr.net/gh/Rekkkkk0x0/SPIDEY@6758757a616770bf9ce3f2a3f5ea5bf0f23c6531/phone-ui/v0.9.6/reunion.3381c8a2a9f506a5.txt",
-        "https://gcore.jsdelivr.net/gh/Rekkkkk0x0/SPIDEY@6758757a616770bf9ce3f2a3f5ea5bf0f23c6531/phone-ui/v0.9.6/reunion.3381c8a2a9f506a5.txt",
-        "https://testingcf.jsdelivr.net/gh/Rekkkkk0x0/SPIDEY@6758757a616770bf9ce3f2a3f5ea5bf0f23c6531/phone-ui/v0.9.6/reunion.3381c8a2a9f506a5.txt"
+        "https://fastly.jsdelivr.net/gh/Rekkkkk0x0/SPIDEY@3c6f9ac3db72364c58de6d0229e3b1fd3a9fbbce/phone-ui/v0.9.7/reunion.f6e0710cf2f2b4c7.txt",
+        "https://gcore.jsdelivr.net/gh/Rekkkkk0x0/SPIDEY@3c6f9ac3db72364c58de6d0229e3b1fd3a9fbbce/phone-ui/v0.9.7/reunion.f6e0710cf2f2b4c7.txt",
+        "https://testingcf.jsdelivr.net/gh/Rekkkkk0x0/SPIDEY@3c6f9ac3db72364c58de6d0229e3b1fd3a9fbbce/phone-ui/v0.9.7/reunion.f6e0710cf2f2b4c7.txt"
       ]
     }
   }
